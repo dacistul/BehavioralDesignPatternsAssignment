@@ -35,7 +35,7 @@ public class OrderController {
     }
 
     @GetMapping("/{id}")
-    public Order getOrder(@PathVariable Long id) {
+    public Order getOrder(@PathVariable long id) {
         return orderService.getOrder(id);
     }
 }

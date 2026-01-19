@@ -1,6 +1,6 @@
 #FileLock
-#Mon Jan 12 13:43:55 EET 2026
+#Mon Jan 19 12:03:47 EET 2026
 hostName=dan-dumitrof
-id=19bb20508f3bd0804129a863fe3186acb0e8dd6069f
+id=19bd5b5e1c2381edcb35a1e8e9189e8cc07f697ef84
 method=file
-server=192.168.0.109\:59597
+server=10.0.0.5\:63232
